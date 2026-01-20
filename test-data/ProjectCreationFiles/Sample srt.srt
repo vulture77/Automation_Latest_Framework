@@ -1,0 +1,516 @@
+1
+00:01:01,680 --> 00:01:17,490
+in the last class, <sb/> we <sb/> told you that, in this course we are going to study <sb/> the structure property relationship in materials which are used by the engineers <sb/> in the practice of their profession
+
+2
+00:01:19,230 --> 00:01:35,310
+and then, before we started talking about <sb/> the structures of materials we said that we shall look into the <sb/> certain aspects of equilibrium <sb/> and kinetics in materials <sb/> which we shall be using time and again.
+
+3
+00:01:35,970 --> 00:01:43,860
+while discussing that, we talked about <sb/> the internal and intensive properties of materials like pressure and temperature
+
+4
+00:01:44,850 --> 00:01:50,790
+then <sb/> extensive properties that's what were talking about <sb/> internal energy <sb/> enthalpy
+
+5
+00:01:52,530 --> 00:02:03,300
+and <sb/> towards the end I was telling that, <sb/> if this energy is to be considered <sb/> for the stability of a material
+
+6
+00:02:04,354 --> 00:02:14,220
+it doesn't match with our common experience <sb/> like about the melting point <sb/> it is the water <sb/> which is stable not ice
+
+7
+00:02:15,761 --> 00:02:23,640
+and <sb/> the enthalpy or the internal energy of water <sb/> is more than that of ice
+
+8
+00:02:26,100 --> 00:02:31,320
+so that stability criterion is what we have to <sb/> look at <sb/> should start from there
+
+9
+00:02:36,600 --> 00:02:40,920
+the material <sb/> has certain internal configuration
+
+10
+00:02:41,580 --> 00:02:48,360
+and to that configuration <sb/> certain energy is <sb/> involved which is called the bound energy
+
+11
+00:02:49,200 --> 00:02:54,090
+that energy is bound to the system <sb/> and that configuration of the material
+
+12
+00:02:55,470 --> 00:02:58,920
+it is not available for material to do any kind of work
+
+13
+00:03:00,540 --> 00:03:14,790
+this <sb/> bound energy <sb/> is also called the entropy factor
+
+14
+00:03:15,360 --> 00:03:21,750
+and we write as, <sb/> T is the temperature in absolute <sb/> S is the entropy.
+
+15
+00:03:23,880 --> 00:03:31,170
+entropy <sb/> we have studied in <sb/> school <sb/> what's <sb/> called a thermal entropy
+
+16
+00:03:31,830 --> 00:04:25,860
+and is defined as, <sb/> we defined the <sb/> entropy S integral of zero to T <sb/> cp by T <sb/> dT.
+
+17
+00:04:31,441 --> 00:04:39,660
+if we compare this with the other properties we define <sb/> internal energy and enthalpy, <sb/> there is no constant term here.
+
+18
+00:04:41,310 --> 00:04:44,880
+means <sb/> entropy at zero kelvin <sb/> is zero
+
+19
+00:04:48,990 --> 00:05:01,320
+this <sb/> is by enlarge <sb/> two for <sb/> what we call the thermal entropy of materials whether they are solids or liquids <sb/> or gases <sb/> the three states of matter
+
+20
+00:05:04,680 --> 00:05:09,660
+but when you come to solids which could be of two kinds crystalline and non crystalline
+
+21
+00:05:10,950 --> 00:05:18,060
+in the non crystalline we shall be materials we have seen the structures are similar to <sb/> that of liquids
+
+22
+00:05:19,110 --> 00:05:22,980
+but in case of crystalline structures which we are going to study in this course
+
+23
+00:05:24,348 --> 00:05:31,410
+shall see the atoms have <sb/> regular arrangement <sb/> periodically repeating pattern is there
+
+24
+00:05:32,730 --> 00:05:37,080
+means there are certain set configurations possible <sb/> in the crystalline solid
+
+25
+00:05:39,150 --> 00:05:51,960
+but also gives rise to <sb/> the <sb/> entropy before I come to talk about that <sb/> difference between solids and <sb/> the other two states of the matter liquids and gases
+
+26
+00:05:53,160 --> 00:06:19,230
+there are <sb/> three kinds of motion <sb/> any atom can have one is <sb/> the oscillatory motion <sb/> second one <sb/> is rotational <sb/> and third is translation
+
+27
+00:06:29,820 --> 00:06:40,740
+in the case of solids, <sb/> starting from zero kelvin, <sb/> and up this is the only motion available at zero kelvin of course there is no motion available.
+
+28
+00:06:42,390 --> 00:06:47,040
+oscillatory motion <sb/> is the only motion available to atoms in the solid state
+
+29
+00:06:48,420 --> 00:06:57,960
+all you would there have are about to reach the melting point <sb/> that some rotational motion also begins <sb/> otherwise that's not the characteristic of solids
+
+30
+00:06:58,800 --> 00:07:07,915
+while <sb/> liquids and gases <sb/> can be characterized by the rotational motion and the translation motion
+
+31
+00:07:13,173 --> 00:07:16,470
+other words <sb/> these two motions are not there in my solids
+
+32
+00:07:17,513 --> 00:07:29,640
+therefore atoms <sb/> in the crystalline solid are oscillating about the mean position what I call a fixed position of the atom <sb/> in the solid or the crystal
+
+33
+00:07:31,320 --> 00:07:39,540
+and the oscillating with varying <sb/> amplitude <sb/> and varying <sb/> direction
+
+34
+00:07:40,860 --> 00:07:46,470
+however starting from zero kelvin even the frequency <sb/> begins to increase
+
+35
+00:07:47,250 --> 00:07:50,370
+because at zero kelvin everything is zero so you can say the frequency is zero
+
+36
+00:07:51,210 --> 00:08:08,730
+it begins to rise <sb/> and by the time it reaches about two hundred kelvin, <sb/> that this <sb/> frequency stabilizers <sb/> and we call this frequency <sb/> the lattice vibration frequency
+
+37
+00:08:21,840 --> 00:08:34,200
+and this lattice vibration frequency is <sb/> ten to the power thirteen <sb/> per second <sb/> at temperatures which exceeds about <sb/> two hundred kelvin
+
+38
+00:08:38,071 --> 00:08:40,380
+and remains <sb/> constant at that
+
+39
+00:08:41,340 --> 00:08:45,540
+most materials we are using <sb/> temperatures have two hundred kelvin
+
+40
+00:08:46,050 --> 00:08:56,580
+so we shall use this as the latest vibration frequency <sb/> for all our studies this course <sb/> this by ten to the power thirteen per second okay,
+
+41
+00:09:57,660 --> 00:10:09,120
+this <sb/> absolute energy which is available <sb/> to the atoms in the crystalline solids <sb/> or non crystalline solids also atoms are oscillating about the position
+
+42
+00:10:10,235 --> 00:10:13,780
+but there is no regular arrangement in case of non crystalline solids
+
+43
+00:10:15,250 --> 00:10:26,020
+this is referred to as the thermal energy <sb/> and <sb/> defined as, <sb/> average energy per atom per mode of oscillation
+
+44
+00:10:36,610 --> 00:10:42,220
+we define as <sb/> K <sb/> into temperature in absolute
+
+45
+00:10:44,740 --> 00:10:46,780
+where K is the boltzmann's constant
+
+46
+00:10:50,470 --> 00:10:58,120
+well <sb/> it's slightly different from what we studied in gases <sb/> studied about <sb/> two by two K T <sb/> okay
+
+47
+00:10:59,260 --> 00:11:13,030
+and boltzmann constant k is <sb/> one point <sb/> three eight <sb/> ten to the power minus twenty three <sb/> joule <sb/> per kelvin
+
+48
+00:11:17,980 --> 00:11:30,940
+this boltzmann constant <sb/> once multiplied by <sb/> another constant that is called avocado's number which is quantity of one mole <sb/> becomes universal gas constant
+
+49
+00:11:41,230 --> 00:11:51,998
+is equal to <sb/> K into N zero <sb/> and that's equal to eight point <sb/> three one four <sb/> joule
+
+50
+00:11:52,750 --> 00:12:00,040
+that's what we have multiplied by this Avogadro number one zero <sb/> we express it <sb/> per mole per kelvin
+
+51
+00:12:08,470 --> 00:12:17,200
+why I am saying this is because this <sb/> interchangeable use of K and R will be coming in this course <sb/> and you have to be aware about it
+
+52
+00:12:28,570 --> 00:12:44,500
+since we talked about the thermal energy <sb/> you have also studied may be <sb/> in that entropy measures randomness in materials <sb/> what randomness does it measure <sb/> talk about the thermal entropy
+
+53
+00:12:45,820 --> 00:12:49,630
+i just said <sb/> atoms are oscillating about their mean position
+
+54
+00:12:51,520 --> 00:12:58,720
+the amplitude of oscillation <sb/> is <sb/> varying <sb/> the direction of oscillation is varying
+
+55
+00:13:00,430 --> 00:13:07,450
+now in the process what happens is <sb/> the two neighbors <sb/> at times may collide
+
+56
+00:13:10,030 --> 00:13:13,030
+during the collision one can transfer the energy to the other
+
+57
+00:13:15,641 --> 00:13:18,880
+and thereby one can gain the energy other can loose the energy
+
+58
+00:13:20,650 --> 00:13:25,870
+other words <sb/> this <sb/> amplitudes <sb/> could be varying from zero to very high
+
+59
+00:13:26,920 --> 00:13:29,860
+and directions can also get change during collisions
+
+60
+00:13:31,840 --> 00:13:39,490
+so randomness therefore is <sb/> in the direction as well as the amplitude <sb/> and amplitude is a measure of the energy
+
+61
+00:13:40,540 --> 00:13:46,960
+therefore <sb/> atoms do not have the same energy which are oscillating above their mean position
+
+62
+00:13:47,470 --> 00:13:52,990
+the one which has a higher amplitude has a higher energy the one which has a lower amplitude has a lower energy
+
+63
+00:13:54,280 --> 00:13:58,000
+so energy is varying from a very small value to a large value
+
+64
+00:13:58,690 --> 00:14:11,110
+and when I talk about the crystals <sb/> even a crystal <sb/> of the size one centimeter by one centimeter by one centimeter <sb/> may have of the order of ten to the power of twenty three atoms in it
+
+65
+00:14:12,490 --> 00:14:24,040
+so I am talking about a very large ensemble of atoms <sb/> where every atom is having random amplitude and random direction of oscillation
+
+66
+00:14:25,570 --> 00:15:19,060
+so this randomness associated is <sb/> in the direction, <sb/> random associated with a thermal entropy is in the direction <sb/> of oscillation <sb/> and <sb/> amplitude of oscillation
+
+67
+00:15:22,720 --> 00:15:29,440
+since it's an ensemble of <sb/> very large number of atoms we can talk of statistics
+
+68
+00:15:30,100 --> 00:15:37,930
+we can talk of an average energy <sb/> we can talk of <sb/> energy created in a particular value and things like that
+
+69
+00:15:38,710 --> 00:15:53,290
+just also seen the maxwell boltzmann statistics <sb/> in case of gases <sb/> area <sb/> this statistics we use <sb/> besides we will be using another statistics which will talk about later <sb/> quite similar to this
+
+70
+00:15:54,760 --> 00:16:03,010
+but what the maxwell boltzmann statistics says in an ensemble <sb/> where the energies are varying from a small value to a large value
+
+71
+00:16:05,050 --> 00:16:10,480
+add this keeps varying at the same time <sb/> when the colliding change of energy is taking place
+
+72
+00:16:11,500 --> 00:16:31,900
+the probability that <sb/> an ensemble species has an energy <sb/> greater than or equal to the given value E <sb/> at the given temperature T <sb/> is given by a number <sb/> exponential of <sb/> minus <sb/> E by K T
+
+73
+00:16:39,610 --> 00:17:02,050
+this <sb/> probability <sb/> when are other <sb/> for all the atoms <sb/> and <sb/> then divided by the total number of atoms available <sb/> shall give me the fraction of atoms which have the energy greater than or equal to the value E
+
+74
+00:17:03,130 --> 00:17:32,680
+so this is also equal to <sb/> fraction of species <sb/> at temperature T
+
+75
+00:18:04,870 --> 00:18:22,210
+now having looked at this thermal entropy and the randomness this measures we shall look at the <sb/> another kind of entropy which does not exist in liquids and gases it exists only in crystalline solids not even in non crystalline solids
+
+76
+00:18:22,750 --> 00:18:31,000
+because we were talking about <sb/> certain arrangements which are called the configurations of atoms <sb/> in the given space which is the crystal
+
+77
+00:18:33,850 --> 00:18:46,900
+and let us say <sb/> I have <sb/> W as the number of configurations <sb/> of the same energy <sb/> that is possible for me to define <sb/> configuration entropy in solids
+
+78
+00:18:52,060 --> 00:19:00,369
+as <sb/> Boltzmann constant times natural logarithm of <sb/> W
+
+79
+00:19:02,860 --> 00:19:06,310
+where W is a number of configurations having the same energy
+
+80
+00:19:09,430 --> 00:19:31,270
+now <sb/> just to look at this <sb/> I take here model <sb/> containing merely sixteen atoms
+
+81
+00:19:33,970 --> 00:19:37,840
+eight atoms at the green kind other eight atoms of the red kind
+
+82
+00:19:39,070 --> 00:19:41,650
+I have tried to arrange them in four possible ways here
+
+83
+00:19:44,231 --> 00:19:49,900
+out of these we can see this <sb/> the arrangements were here,
+
+84
+00:19:51,580 --> 00:19:52,690
+green is neighbor to,
+
+85
+00:20:18,750 --> 00:20:41,040
+in here we see that <sb/> the <sb/> this red is surrounded by green here and green there that means you can say let's say A atom this is B atom <sb/> A B bond
+
+86
+00:20:41,580 --> 00:20:44,880
+this is also an A B bond, this is also an A B bond, this is also an A B bond.
+
+87
+00:20:45,686 --> 00:20:48,960
+but here we find this is a <sb/> A A bond
+
+88
+00:20:49,890 --> 00:20:58,350
+and here we find again <sb/> this is an <sb/> A A bond <sb/> again A B bond <sb/> like here we have B B bond and so on so forth
+
+89
+00:20:59,700 --> 00:21:05,010
+same is true about the second arrangement here, they are A A bonds, B B bonds and A B bonds.
+
+90
+00:21:05,579 --> 00:21:13,366
+and the other two arrangement which I am showing here <sb/> so there are only A B bonds, there is no A A bond, there is no B B bond.
+
+91
+00:21:13,671 --> 00:21:17,580
+look at here <sb/> I have only A A bonds and B B bonds
+
+92
+00:21:18,300 --> 00:21:26,610
+this is just an interface here <sb/> but on this side this is A A bonds on the right side there are B B bonds.
+
+93
+00:21:28,050 --> 00:21:31,920
+there are no A B bonds here while there are no A A bonds and B B bonds here
+
+94
+00:21:32,820 --> 00:21:45,360
+this and these two arrangements probably do not have <sb/> the same energy as compared to the other two <sb/> where there are locations for A and B are randomly decided
+
+95
+00:21:47,220 --> 00:22:27,480
+but if I looked at <sb/> how many arrangements do I have <sb/> then it's possible for me to workout the W <sb/> as <sb/> sixteen c eight
+
+96
+00:22:28,830 --> 00:22:41,970
+which can be written as <sb/> sixteen factorial <sb/> divided by <sb/> sixteen minus eight factorial <sb/> multiplied by eight factorial
+
+97
+00:22:43,020 --> 00:22:59,340
+can <sb/> simplify this <sb/> we'll see that sixteen <sb/> to fourteen <sb/> to thirteen <sb/> twelve <sb/> eleven <sb/> ten <sb/> nine
+
+98
+00:23:01,050 --> 00:23:07,500
+divided by eight <sb/> seven <sb/> six <sb/> five
+
+99
+00:23:11,730 --> 00:23:15,630
+it's very easy to <sb/> simplify this eight into to cuts sixteen
+
+100
+00:23:16,627 --> 00:23:30,660
+and let say six cancel with <sb/> twelve <sb/> seven cancel with fourteen <sb/> then five into three cancels with fifteen <sb/> and with four this two and two will cancel with this four
+
+101
+00:23:31,140 --> 00:23:38,910
+and with thirteen eleven ten and nine <sb/> that makes it eleven in to nine ninety nine <sb/> so that is thirteen into nine ninety.
+
+102
+00:23:41,370 --> 00:23:55,230
+and that should be not difficult to work out should be <sb/> the twelve thousand eight hundred seventy arrangements possible out of which <sb/> only two are the kinds
+
+103
+00:23:56,250 --> 00:24:02,850
+where I have only A B bonds or I have A A bonds and B B bonds <sb/> those are called the orders <sb/> arrangements
+
+104
+00:24:04,470 --> 00:24:08,310
+the only two ordered arrangements while rest of them are all random arrangements
+
+105
+00:24:08,850 --> 00:24:14,340
+so I can neglect two here it will not affect me <sb/> when I work out on natural logarithm of this number
+
+106
+00:24:16,020 --> 00:24:29,040
+but once I have ten by twenty three atoms <sb/> and I try to work out this number W <sb/> it becomes <sb/> a very large number and then subtraction of two is <sb/> just <sb/> no problem
+
+107
+00:24:29,460 --> 00:24:48,180
+and we can do that approximation <sb/> right so <sb/> while talking about the W <sb/> strictly is a number <sb/> of considerations of the same energy <sb/> that I have shown you that some are more having more energy <sb/> some are having less energy and the arrangement which have different energy are only two
+
+108
+00:24:49,380 --> 00:24:51,390
+like in this case of with two atoms
+
+109
+00:24:52,020 --> 00:24:55,950
+if there are more atoms I could have more kind of <sb/> configurations of that kind
+
+110
+00:24:59,615 --> 00:25:06,513
+why the two which we are leaving I have different energies
+
+111
+00:25:06,540 --> 00:25:11,370
+yes it is a very good question A A bond doesn't have the same energy as the A B bond
+
+112
+00:25:12,390 --> 00:25:27,150
+B B bond doesn't have the same energy as the A A bond <sb/> so all three bonds have different energies <sb/> where I have an ensemble only A B bonds <sb/> of one energy <sb/> where I have A A bonds it's a one energy <sb/> where I have only B B bonds another
+
+113
+00:25:27,720 --> 00:25:42,360
+so this energy is going to be different of the ensemble <sb/> right, <sb/> right.
+
+114
+00:25:48,600 --> 00:26:07,650
+coming back to this <sb/> where we wrote <sb/> this entropy S <sb/> W is going to be very large number times <sb/> and <sb/> factorial <sb/> of ten to the power twenty three
+
+115
+00:26:08,520 --> 00:26:21,810
+so normally we use sterling approximation to simplify that <sb/> which says logarithm of <sb/> x factorial <sb/> is x <sb/> log x minus x
+
+116
+00:26:22,538 --> 00:26:25,437
+provided x is greater than one
+
+117
+00:26:28,680 --> 00:26:33,690
+so that's is Stirling's approximation we make use of <sb/> to simplify <sb/> this number
+
+118
+00:26:41,640 --> 00:27:22,800
+so now we have seen the <sb/> entropy <sb/> of two kinds <sb/> one the thermal entropy <sb/> talked about <sb/> thermal entropy and the configurational entropy
+
+119
+00:27:30,870 --> 00:27:41,250
+so my solid is going to have the thermal entropy as well as a configuration means <sb/> thermal entropy is temperature dependent and configuration entropy is temperature independent
+
+120
+00:27:42,030 --> 00:27:45,960
+the configurations of atoms does not do with the temperature
+
+121
+00:27:46,560 --> 00:27:50,730
+so this is temperature dependent <sb/> and this is temperature independent
+
+122
+00:27:58,350 --> 00:28:16,020
+now this <sb/> sum of the two entropies is the entropy of my crystalline solid <sb/> and <sb/> the bond energy is therefore which is T into S <sb/> is to the <sb/> is bound to the configuration of the system
+
+123
+00:28:16,710 --> 00:28:24,870
+and therefore <sb/> from my <sb/> enthalpy of the internal energy will separate this <sb/> it becomes my free energy.
+
+124
+00:28:38,250 --> 00:29:02,700
+free energy <sb/> is the <sb/> total energy <sb/> and bound energy is the entropy factor
+
+125
+00:29:03,660 --> 00:29:12,030
+so we define it two ways one is the Gibb's free energy we just said is G <sb/> is enthalpy <sb/> minus the bound energy
+
+126
+00:29:13,350 --> 00:29:19,860
+and Helmholtz free energy we define as E <sb/> is equal to U minus T S.
+
+127
+00:29:22,680 --> 00:29:30,840
+in case of solids I already said that <sb/> P V term is negligible, the difference between the internal energy and enthalpy is negligible
+
+128
+00:29:31,560 --> 00:29:42,720
+so for S <sb/> Gibb's free energy and helmholtz free energy are also <sb/> almost same and therefore we use them interchangeably <sb/> as and when required
+
+129
+00:29:43,859 --> 00:29:47,070
+okay, <sb/> so for S <sb/> in solids
+

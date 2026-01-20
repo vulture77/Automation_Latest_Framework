@@ -1,0 +1,41 @@
+
+# Ignore test reports
+test-output/
+ExtentReport/
+
+# Ignore IDE settings
+
+# Eclipse/IDE files
+.classpath
+.project
+.settings/
+
+
+# Ignore build artifacts
+target/
+*.class
+
+# Ignore temp and lock files
+*.log
+*.tmp
+*.swp
+~$*
+
+# Ignore Excel temp files
+test-data/~$*
+
+#Ignore xml
+*.xml
+!testng.xml
+
+# Maven/Gradle build output
+target/
+
+# Test reports
+test-output/
+ExtentReport/
+*.html
+*.xml
+
+# Excel temp files
+~$*.xlsx
